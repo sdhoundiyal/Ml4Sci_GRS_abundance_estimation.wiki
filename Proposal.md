@@ -68,7 +68,18 @@ Both networks were trained with the Adam optimizer with a learning rate of 10-5.
 
 Table 1: RMSE values returned by the multi-task CNN and mean abundances
 
-
+| Element  | Training-set RMSE | Test-set RMSE  | Mean value |
+| ------------- | ------------- | ------------- | ------------- |
+| Aluminum  | 0.14  | 0.14  | 0.61  |
+| Calcium  | 0.13  | 0.15  | 0.56  |
+| Iron  | 0.2  | 0.19  | 0.19  |
+| Magnesium  | 0.17  | 0.19  | 0.41  |
+| Oxygen  | 0.15  | 0.15  | 0.68  |
+| Potassium  | 0.19  | 0.19  | 0.2  |
+| Silicon  | 0.15  | 0.15  | 0.65  |
+| Thorium  | 0.17  | 0.19  | 0.15  |
+| Titanium  | 0.16  | 0.15  | 0.12  |
+| Uranium  | 0.17  | 0.19  | 0.15  |
 
 ## Limitations in the current implementation and major takeaways
 
