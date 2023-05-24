@@ -57,9 +57,11 @@ The RF models had 120 trees each, with each tree being restricted to a maximum d
 Two CNN configurations were tested: (i) a single-objective CNN to predict the abundance values for oxygen; (ii) a multi-objective CNN to predict all abundance values together. It was hypothesized that simultaneously optimizing for all elements would have a regularizing effect on the network. No hyper-parameter tuning was applied, and the architectures for both networks are shown in figures 1 and 2, respectively.
 
 ![Single_task_CNN_architecture](images/multitask_CNN.png)
+
 Fig. 1: Architecture of the single-task CNN
 
 ![Multi-task CNN architecture](images/regular_CNN.png)
+
 Fig. 2: Architecture of the multi-task CNN
 
 Both networks were trained with the Adam optimizer with a learning rate of 10-5. The RMSE of the Oxygen abundance from the first network was 0.14 (same as the SVR and RF models). In contrast, the results from the second architecture are summarized in table 1. It is observed that this regularization scheme returns a slightly lower RMSE for oxygen.
