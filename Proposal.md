@@ -67,6 +67,8 @@ Both networks were trained with the Adam optimizer with a learning rate of 10-5.
 
 Table 1: RMSE values returned by the multi-task CNN and mean abundances
 
+
+
 ## Limitations in the current implementation and major takeaways
 
 There were three significant limitations in the current processing pipeline: (i) accepted spectra with the removal of the Compton continuum were used as input; (ii) the entire training set was fed to the network in a single batch ; (iii) the abundance values for each mineral were scaled to the same range (0-1). The first two limitations lead to minor features being ignored during training, while the third is physically inconsistent and would confuse the network, leading to poorer performance.
@@ -115,3 +117,16 @@ This project will have four key deliverables (listed below).The timeline to achi
 
 Table 2: Proposed timeline
 
+# References
+
+spectral unmixing of geological materials. ISPRS Journal of Photogrammetry and Remote Sensing, 183, pp.307-320.
+
+Feldman, W.C., Barraclough, B.L., Fuller, K.R., Lawrence, D.J., Maurice, S., Miller, M.C., Prettyman, T.H. and Binder, A.B., 1999. The Lunar Prospector gamma-ray and neutron spectrometers. Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment, 422(1-3), pp.562-566.
+
+Prettyman, T.H., Feldman, W.C., Lawrence, D.J., McKinney, G.W., Binder, A.B., Elphic, R.C., Gasnault, O.M., Maurice, S. and Moore, K.R., 2002, March. Library least squares analysis of Lunar Prospector gamma-ray spectra. In Proc. Lunar Planet. Sci. Conf. 33rd.
+
+Sahoo, M.M., Arun, P.V. and Porwal, A., 2021, March. Support Vector Machines for Unmixing Geological Mixtures. In 2021 11th Workshop on Hyperspectral Imaging and Signal Processing: Evolution in Remote Sensing (WHISPERS) (pp. 1-6). IEEE.
+
+Wan, L., Chen, T., Plaza, A. and Cai, H., 2021. Hyperspectral unmixing based on spectral and sparse deep convolutional neural networks. IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing, 14, pp.11669-11682.
+
+Wang, L., Liu, D., Wang, Q. and Wang, Y., 2013. Spectral unmixing model based on least squares support vector machine with unmixing residue constraints. IEEE Geoscience and Remote Sensing Letters, 10(6), pp.1592-1596.
