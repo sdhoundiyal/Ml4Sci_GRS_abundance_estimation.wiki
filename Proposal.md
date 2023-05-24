@@ -92,6 +92,7 @@ The first issue can be solved by applying a constant scaling factor to the loss 
 The architecture is described in figure 3. X and X’ are 512 channel vectors representing the original and reconstructed spectra, and Z is an 11-dimensional representation.
 
 ![Auto-encoding CNN architecture](images/auto_encoder.png)
+
 Fig. 3: Architecture of the proposed auto-encoding CNN
 
 The constraints on Z can be described as:
