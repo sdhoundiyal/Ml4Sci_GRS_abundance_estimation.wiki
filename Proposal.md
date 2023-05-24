@@ -56,11 +56,10 @@ The RF models had 120 trees each, with each tree being restricted to a maximum d
 
 Two CNN configurations were tested: (i) a single-objective CNN to predict the abundance values for oxygen; (ii) a multi-objective CNN to predict all abundance values together. It was hypothesized that simultaneously optimizing for all elements would have a regularizing effect on the network. No hyper-parameter tuning was applied, and the architectures for both networks are shown in figures 1 and 2, respectively.
 
-
-
+![Single_task_CNN_architecture](images/multitask_CNN.png)
 Fig. 1: Architecture of the single-task CNN
 
-
+![Multi-task CNN architecture](images/regular_CNN.png)
 Fig. 2: Architecture of the multi-task CNN
 
 Both networks were trained with the Adam optimizer with a learning rate of 10-5. The RMSE of the Oxygen abundance from the first network was 0.14 (same as the SVR and RF models). In contrast, the results from the second architecture are summarized in table 1. It is observed that this regularization scheme returns a slightly lower RMSE for oxygen.
@@ -90,16 +89,20 @@ This scheme cannot be directly applied to the GRS dataset as the abundances of U
 The first issue can be solved by applying a constant scaling factor to the loss computed for Uranium, Thorium and Potassium. In comparison, the second issue can be addressed by adding an additional node in the low-rank representation; the target value for this node would be equal to the difference between the sum of the abundances of all elements and one.
 The architecture is described in figure 3. X and X’ are 512 channel vectors representing the original and reconstructed spectra, and Z is an 11-dimensional representation.
 
+![Auto-encoding CNN architecture](images/auto_encoder.png)
 Fig. 3: Architecture of the proposed auto-encoding CNN
 
 The constraints on Z can be described as:
 
+![](images/intial_loss.png)
 
 The first 7 channels in Z correspond to the abundances of O, Si, Ti, Al, Fe, Mg, and Ca, the next three to U, Th and K, and the final channel z11 is given by:
 
+![](images/additional_term.png)
 
 The objective function is defined as
 
+![](images/objective.png)
 
 here the first term is the loss for the abundance of O, Si, Ti, Al, Fe, Mg, and Ca, the second term denotes the  scaled loss for the abundance of  U, Th and K, the third term is the deviation between the term used to make the vector equal to one, and the final term represents the scaled reconstruction loss.
 Here  and  are hyper-parameters used to scale the loss.
@@ -116,7 +119,7 @@ This project will have four key deliverables (listed below).The timeline to achi
 (iv). Documentation for the code and how to use it, as well a report on the experiments carried out.
 
 Table 2: Proposed timeline
-
+![](images/timeline.png)
 # References
 
 spectral unmixing of geological materials. ISPRS Journal of Photogrammetry and Remote Sensing, 183, pp.307-320.
