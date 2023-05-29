@@ -38,3 +38,17 @@
 
 
 3. [This dataset](https://github.com/sdhoundiyal/Ml4Sci_GRS_abundance_estimation/blob/main/Dataset/GRSFiveDegreeSectionDataset.pkl) was created based using the above code, based on the above discussion.
+
+
+# Goals for the upcoming week
+
+1. Initial experiments with single-task CNNs are to be conducted.
+
+2. The results from the above experiments are to be analysed and discussed with the mentors.
+
+3. Experiments with spectra collected at ~30km altitude, and analysis of wether it can be used to supplement the data.
+
+
+# Current issues
+
+Currently, there are no issues.
