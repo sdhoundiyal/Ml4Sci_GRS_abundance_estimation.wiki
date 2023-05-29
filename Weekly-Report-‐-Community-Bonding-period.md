@@ -49,6 +49,6 @@
 3. Experiments with spectra collected at ~30km altitude, and analysis of wether it can be used to supplement the data.
 
 
-# Current issues
+# Issues, if any:-
 
 Currently, there are no issues.
