@@ -29,12 +29,12 @@
 
 >> 2.2.3. Three notebooks were created to generate the corrected dataset:
 
->>> 2.2.3.1. This involved correcting the data using the dead time of the sensor.
+>>> 2.2.3.1. [Retrieving the GRS spectra from PDS](https://github.com/sdhoundiyal/Ml4Sci_GRS_abundance_estimation/blob/main/Notebooks/Data_retrieval_and_Dataset_creation/SaveRegionWiseSpectra.ipynb).
 
->>> 2.2.3.2. Time-based normalizations and interpretation of the summed spectra on a logarithmic scale were identified.
+>>> 2.2.3.2. [Generate the dataset (as a dataframe) using the retrieved spectra and elemental abundances](https://github.com/sdhoundiyal/Ml4Sci_GRS_abundance_estimation/blob/main/Notebooks/Data_retrieval_and_Dataset_creation/GenerateElementalDataset.ipynb)
 
->>> 2.2.3.3. Three notebooks were created to generate the corrected dataset:
+>>> 2.2.3.3. [Plotting sample spectra from the dataset.](https://github.com/sdhoundiyal/Ml4Sci_GRS_abundance_estimation/blob/main/Notebooks/Data_retrieval_and_Dataset_creation/plotting%20examples.ipynb)
 
 
 
-3. This dataset was created based using the above code, based on the above discussion.
+3. [This dataset](https://github.com/sdhoundiyal/Ml4Sci_GRS_abundance_estimation/blob/main/Dataset/GRSFiveDegreeSectionDataset.pkl) was created based using the above code, based on the above discussion.
